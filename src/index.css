@@ -5,6 +5,7 @@
 :root {
   --color-parchment: #F2EADB;
   --color-paper: #FAF6EE;
+  --color-paper-dark: #f3e8d3;
   --color-paper-warm: #F7F0E3;
   --color-field: #FFFDF8;
   --color-ink: #2A221C;
@@ -35,14 +36,29 @@ body {
 }
 
 .home-card {
-  max-width: 860px;
+  max-width: 900px;
   width: 100%;
+  height: 100%;
+  min-height: 600px;
   background: var(--color-paper);
   border: 1px solid var(--color-border);
   outline: 1px solid var(--color-gold);
   outline-offset: 6px;
   border-radius: 4px;
-  padding: 56px 48px;
+  padding: 40px 64px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.home-head {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  
+  margin-bottom: 12px;
 }
 
 .home-emblem {
@@ -51,7 +67,7 @@ body {
 
 .home-title {
   font-family: var(--font-title);
-  font-weight: 700;
+  font-weight: 00;
   font-size: 48px;
   letter-spacing: 0.06em;
   color: var(--color-ink);
@@ -60,17 +76,40 @@ body {
 .home-subtitle {
   font-size: 19px;
   color: var(--color-ink-muted);
+  font-size: 18px;
 }
 
 .home-divider {
   height: 1px;
   background: var(--color-border);
+  width: 100%;
+  margin: 25px 0px;
+}
+
+.home-actions {
+  flex-grow: 1;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  padding-bottom: 40px;
+
+  flex-direction: row;
+  justify-content: space-around;
 }
 
 .home-option {
   border: 1px solid var(--color-border);
   border-radius: 6px;
-  padding: 24px;
+  padding: 0px 24px;
+
+  width: 370px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+.home-descriptif {
+  font-size: 16px;
 }
 
 .home-option--create {
@@ -92,6 +131,10 @@ body {
   font-size: 14px;
   font-weight: 500;
   color: var(--color-ink);
+
+  display: flex;
+  flex-direction: column;
+  padding-top: 10px;
 }
 
 .field-input {
@@ -115,6 +158,7 @@ body {
   font-weight: 700;
   font-size: 16px;
   letter-spacing: 0.04em;
+  transition: background-color 150ms ease-in;
 }
 
 .button-secondary {
@@ -127,6 +171,16 @@ body {
   font-weight: 700;
   font-size: 16px;
   letter-spacing: 0.04em;
+  transition: background-color 150ms ease-in;
+}
+
+
+.button-primary:hover {
+  background: var(--color-blood-dark);
+}
+
+.button-secondary:hover {
+  background: var(--color-paper-dark);
 }
 
 .home-footnote {
