@@ -1,0 +1,10 @@
+.campaign {
+    display: flex;
+    flex-direction: column;
+}
+
+.initCampaign {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}

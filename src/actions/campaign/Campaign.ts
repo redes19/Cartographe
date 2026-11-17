@@ -1,6 +1,8 @@
 import type { Campaign, Layer, Sheet, Step, Node } from "../../modele/types";
 
 export function initializedCampaign(nameOfCampaign : string): Campaign {
+    if(nameOfCampaign.length === 0) throw new Error("Le nom de la campagne est manquant");
+
     return {
         version: 1,
         name: nameOfCampaign,

@@ -27,6 +27,41 @@ body {
   font-family: var(--font-body);
 }
 
+/******************************************************/
+/*********************** Header ***********************/
+/******************************************************/
+
+.app-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+  height: 56px;
+  padding: 0 20px;
+  background: var(--color-ink);
+  color: var(--color-parchment);
+}
+
+.app-header-title {
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: 0.06em;
+}
+
+.app-header-separator {
+  color: #CDBFA6;
+}
+
+.app-header-campaign {
+  font-size: 17px;
+  font-weight: 500;
+}
+
+/******************************************************/
+/*********************** Home Page ********************/
+/******************************************************/
+
 .home {
   min-height: 100vh;
   display: flex;
@@ -186,4 +221,9 @@ body {
 .home-footnote {
   font-size: 14px;
   color: var(--color-ink-muted);
+}
+
+.error {
+  font-size: 10px;
+  color: red;
 }

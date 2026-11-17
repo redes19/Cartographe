@@ -5,6 +5,7 @@ export type TypeDeFlag = "info" | "relique" | "malediction"
 export type StepRole = "depart" | "en cours" | "fin"
 export type Progress = "brouillon" | "pret"
 
+
 export interface Layer {
     id: string;
     name: string;

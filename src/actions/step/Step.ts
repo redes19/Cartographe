@@ -11,3 +11,12 @@ export function createStep(nodeBase : NodeBase, layer: string, role: StepRole, g
         changeStatus,
     }
 }
+
+export function createSheetStatus(sheet : string, status: string): SheetStatus {
+    if(sheet === null|| status === null) throw new Error("Infos manquantes");
+
+    return {
+        sheet,
+        status
+    }
+}
