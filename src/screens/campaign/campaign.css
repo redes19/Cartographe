@@ -1,10 +1,22 @@
 .campaign {
     display: flex;
     flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    width: 100%;
+    height: 100%;
 }
 
 .initCampaign {
     display: flex;
     flex-direction: column;
     justify-content: center;
+}
+
+.container-graph {
+    width: 75%;
+    min-height: 500px;
+    height: 94vh;
+    background-color: var(--color-paper-dark);
+    border: 1px solid black;
 }

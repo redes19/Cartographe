@@ -4,8 +4,9 @@ import type { Campaign } from '../../modele/types';
 import './campaign.css';
 import { createLayer, getNextLayerOrder } from '../../actions/layer/Layer';
 import { createNodeBase } from '../../actions/node/Node';
-import { createSheetStatus, createStep } from '../../actions/step/Step';
+import { createStep } from '../../actions/step/Step';
 import { insertLayerInCampaign, insertNodeInCampaign } from '../../actions/campaign/Campaign';
+import CampaignGraph from '../../graphe/CampaingGraph'
 
 interface CampaignScreenProps {
     campaign: Campaign
@@ -23,7 +24,6 @@ const CampaignScreen = ({campaign, onUpdateCampaign}: CampaignScreenProps) => {
         const nodeId = crypto.randomUUID();
 
         try {
-            console.log("Debut de la création du node");
             const nextOrder = getNextLayerOrder(campaign);
 
             const layer = createLayer(layerId, layerName, nextOrder);
@@ -49,7 +49,7 @@ const CampaignScreen = ({campaign, onUpdateCampaign}: CampaignScreenProps) => {
                 campaignName={campaign.name}
             />
             {campaign.nodes.length === 0 ? 
-                <div className='home campaign'>
+                <div className='campaign'>
                     <h1>Cartographe</h1>
                     <div className='initCampaign'>
                         <p>Initialiser votre campagne</p>
@@ -85,8 +85,10 @@ const CampaignScreen = ({campaign, onUpdateCampaign}: CampaignScreenProps) => {
                     </div>
                 </div>
             :
-            <div className='home'>
-                <h1>test</h1> 
+            <div>
+                <CampaignGraph
+                    campaign={campaign}
+                />
             </div>   
         }
         </>
